@@ -44,6 +44,14 @@ export function ContactSection({ config }: ContactSectionProps) {
           <div className="mt-7">
             <SocialLinks socials={config.socials} />
           </div>
+          <a
+            className="mt-2 inline-block py-3 text-sm"
+            href="/resume/Pranav-Avasthi-Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View resume
+          </a>
         </div>
         <ContactForm />
       </div>

@@ -69,6 +69,7 @@ env.ts                    # validated public environment configuration
 public/
   images/
   fonts/                  # only if self-hosting non-next/font files
+  resume/                 # resume PDF linked from Contact
 ```
 
 This project doesn't use a `src/` directory - everything sits at the repo root, sibling to `app/`. Keep it that way; don't introduce `src/` later without updating this file and the `@/*` path alias in `tsconfig.json`.
