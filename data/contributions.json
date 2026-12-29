@@ -3,7 +3,7 @@
     "id": "cashfree-react-native-expo",
     "title": "Integrating Cashfree Payments with React Native Expo",
     "description": "A walkthrough on integrating Cashfree's payment gateway into a React Native Expo app, from setup to a working checkout flow.",
-    "tag": "YouTube · 1.7K+ views",
+    "tag": "YouTube · 1.9K+ views",
     "image": {
       "src": "https://res.cloudinary.com/dlnbxkljg/image/upload/v1789545342/video_rkvc0s.png",
       "alt": "Thumbnail for the Cashfree Payments with React Native Expo video"
@@ -25,6 +25,20 @@
     "link": {
       "label": "Read the article",
       "url": "https://geekyants.com/en-in/blog/implementing-rtl-right-to-left-in-react-native-expo---a-step-by-step-guide"
+    }
+  },
+  {
+    "id": "instagram-like-reels-react-native",
+    "title": "Building Instagram-Like Reels in React Native",
+    "description": "A practical guide to building Instagram-like Reels in React Native, covering HLS streaming, video preloading, cross-platform caching, and playback performance optimization - published on GeekyAnts' engineering blog.",
+    "tag": "Blog",
+    "image": {
+      "src": "https://res.cloudinary.com/dlnbxkljg/image/upload/v1798541582/blog-2_wp2rdj.png",
+      "alt": "Banner for the guide to building Instagram-like Reels in React Native"
+    },
+    "link": {
+      "label": "Read the article",
+      "url": "https://geekyants.com/blog/building-instagram-like-reels-in-react-native-video-preloading-caching-and-performance-optimization"
     }
   },
   {
